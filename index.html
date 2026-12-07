@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub - Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>StudyHub</h1>
+    <p>Learn anything, anytime</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#resources">Resources</a></li>
+      <li><a href="#media">Videos and Audio</a></li>
+      <li><a href="#tips">Study Tips</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+
+    <main>
+
+      <section id="welcome">
+        <h2>Welcome to StudyHub</h2>
+        <p>StudyHub is a website for students where you can find courses, notes, videos and other useful learning materials in one place. It is free and easy to use.</p>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900" alt="Students studying together in a library" class="banner">
+      </section>
+
+      <section id="courses">
+        <h2>Popular Courses</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=500" alt="Computer screen showing code">
+            <h3>Web Development</h3>
+            <p>Learn HTML and CSS to build your own websites.</p>
+            <a href="#">Read more</a>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=500" alt="Maths equations on a board">
+            <h3>Mathematics</h3>
+            <p>Algebra, logic and problem solving made simple.</p>
+            <a href="#">Read more</a>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=500" alt="Science lab equipment">
+            <h3>Science</h3>
+            <p>Basic physics, chemistry and biology notes.</p>
+            <a href="#">Read more</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="resources">
+        <h2>Learning Resources</h2>
+        <div class="resource-grid">
+          <article class="resource big">
+            <h3>Lecture Notes</h3>
+            <ul>
+              <li><a href="#">HTML basics notes</a></li>
+              <li><a href="#">CSS basics notes</a></li>
+              <li><a href="#">Maths formula sheet</a></li>
+            </ul>
+          </article>
+          <article class="resource">
+            <h3>Past Papers</h3>
+            <ol>
+              <li><a href="#">Year 1 paper</a></li>
+              <li><a href="#">Year 2 paper</a></li>
+            </ol>
+          </article>
+          <article class="resource">
+            <h3>Useful Websites</h3>
+            <ul>
+              <li><a href="https://www.w3schools.com/" target="_blank">W3Schools</a></li>
+              <li><a href="https://www.khanacademy.org/" target="_blank">Khan Academy</a></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="media">
+        <h2>Videos and Audio</h2>
+
+        <!-- Option A: your own video file (put it in a "media" folder next to index.html) -->
+        <figure>
+          <video controls width="400" poster="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=400">
+            <source src="media/how-to-study-effectively.mp4" type="video/mp4">
+            Your browser does not support video.
+          </video>
+          <figcaption>Figure 1: How to Study Effectively (video lesson)</figcaption>
+        </figure>
+
+        <!-- Option B: YouTube embed (replace VIDEO_ID with the ID from the video's link).
+             To use it, delete Option A above and remove the comment markers around this block. -->
+        <!--
+        <figure>
+          <iframe width="400" height="225"
+            src="https://www.youtube.com/embed/VIDEO_ID"
+            title="Study techniques video" allowfullscreen></iframe>
+          <figcaption>Figure 1: Study techniques video</figcaption>
+        </figure>
+        -->
+
+        <h3>Audio Lesson: Focus Music for Studying</h3>
+        <audio controls>
+          <source src="media/focus-study-music.mp3" type="audio/mpeg">
+          Your browser does not support audio.
+        </audio>
+      </section>
+
+      <section id="tips">
+        <h2>Study Tips</h2>
+        <p>Here are some tips to help you study better:</p>
+        <ul>
+          <li>Make a timetable and follow it.</li>
+          <li>Take short breaks every 45 minutes.</li>
+          <li>Practice past papers before exams.</li>
+          <li>Sleep well before exam day.</li>
+        </ul>
+      </section>
+
+    </main>
+
+    <aside>
+      <h2>Announcements</h2>
+      <ul>
+        <li>Assignment due on 5 December</li>
+        <li>Library workshop on 12 December</li>
+        <li>Revision week starts 20 December</li>
+      </ul>
+      <h2>Quick Links</h2>
+      <ul>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#resources">Resources</a></li>
+        <li><a href="#tips">Study Tips</a></li>
+      </ul>
+    </aside>
+
+  </div>
+
+  <footer id="contact">
+    <div>
+      <h3>StudyHub</h3>
+      <p>A learning platform for students.</p>
+    </div>
+    <div>
+      <h3>Links</h3>
+      <p><a href="#courses">Courses</a></p>
+      <p><a href="#resources">Resources</a></p>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <p>Email: info@studyhub.com</p>
+      <p>Kathmandu, Nepal</p>
+    </div>
+    <p class="copyright">&copy; 2026 StudyHub. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
